@@ -1,0 +1,158 @@
+html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbería en Casa</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background: #1a1a1a;
+            color: #fff;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #2c2c2c, #1a1a1a);
+            border-radius: 20px;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            font-size: 2.5em;
+            color: #ffd700;
+            margin-bottom: 10px;
+        }
+        
+        .tagline {
+            font-size: 1.2em;
+            color: #ccc;
+        }
+        
+        section {
+            background: #2c2c2c;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+        }
+        
+        h2 {
+            color: #ffd700;
+            margin-bottom: 20px;
+            border-left: 4px solid #ffd700;
+            padding-left: 15px;
+        }
+        
+        .servicio {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #444;
+        }
+        
+        .servicio:last-child {
+            border-bottom: none;
+        }
+        
+        .precio {
+            color: #ffd700;
+            font-weight: bold;
+        }
+        
+        .whatsapp-btn {
+            display: inline-block;
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.2em;
+            margin-top: 10px;
+            transition: transform 0.3s;
+        }
+        
+        .whatsapp-btn:hover {
+            transform: scale(1.05);
+        }
+        
+        .horario {
+            line-height: 1.8;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #888;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✂️ BARBERÍA [Fro'style]</h1>
+            <p class="tagline">Estilo y calidad desde casa</p>
+        </header>
+        
+        <section>
+            <h2>📌 Sobre mí</h2>
+            <p>Barbero profesional con años de experiencia. Trabajo desde mi hogar con todas las medidas de higiene y desinfección. Atención personalizada y ambiente familiar.</p>
+        </section>
+        
+        <section>
+            <h2>✂️ Servicios y Precios</h2>
+            <div class="servicio">
+                <span>Corte de cabello</span>
+                <span class="precio">$11.000</span>
+            </div>
+            <div class="servicio">
+                <span>Arreglo de barba</span>
+                <span class="precio">$10.000</span>
+            </div>
+            <div class="servicio">
+                <span>Corte + Barba (Combo)</span>
+                <span class="precio">$22.000</span>
+            </div>
+            <div class="servicio">
+                <span>Perfilado con navaja</span>
+                <span class="precio">$8.000</span>
+            </div>
+        </section>
+        
+        <section>
+            <h2>📅 Horario</h2>
+            <div class="horario">
+                Lunes a Viernes: 3:30 PM - 8:00 PM<br>
+                Sábados: 11:00 AM - 8:00 PM<br>
+                Domingos: 2:00 PM - 8:00 PM<br>
+            </div>
+        </section>
+        
+        <section style="text-align: center;">
+            <h2>📞 Contacto</h2>
+            <p>📍 Ubicación: [PARAISO] - Consulta dirección por WhatsApp</p>
+            <br>
+            <a href="https://wa.me/573105795486 class="whatsapp-btn">📱 Agenda por WhatsApp</a>
+        </section>
+        
+        <footer>
+            Barbería en Casa - Todos los derechos reservados
+        </footer>
+    </div>
+</body>
+</html>g
